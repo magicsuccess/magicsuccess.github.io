@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T07:47:38.865Z",
+  "checkedAt": "2026-11-30T08:48:33.627Z",
   "advisoryOnly": true,
   "note": "ผลตรวจอัตโนมัติใช้แจ้งเตือนเท่านั้น ไม่ถอดสินค้าอัตโนมัติ เพราะ marketplace อาจป้องกัน bot",
   "summary": {
@@ -14,7 +14,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/1664929262/47860804481?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAyvLFBPA43J2F4fGMYVaHL1XCq1f3iqrmsykU0XV-l5gsCBDLy5C9VW_LF4Hgf6PYBRYgZ2mLDXc0-GvYMh2qCQeUxQ5-oR0Z2t8mdQgAhlYhTsRs5RAWhf1fHANeTg4WelZxqp8tebU4TIpoKyVdW3462yQ2LJuUVumcrnI5KXnkmRSxsNYMvvTpVt_nKnKluERrq5&mmp_pid=an_15378290370&uls_trackid=578a15ej00ki&utm_campaign=id_7N8pPLeLjhF&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vbfuevms5"
+        "finalUrl": "https://shopee.co.th/opaanlp/1664929262/47860804481?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAyc9QjpkwHtN85Yq7HjqnAFzLFteyKHWE8YR0H-X_3GCmcmjB3XZU72h8OqOIxzvvE5lsR8cwMmyXeN6LSVRoqPRMf_KeRbQNykBew2LkL6bCTZgnZ8GF0lLs_Krs95nKb6V1eTshAW0UxnmUKD-o5NloINcPAZR1UuuUeN3cgdZasWKsk4Sckfx6zRYgDjaoVTIF8w&mmp_pid=an_15378290370&uls_trackid=578ijveu00m0&utm_campaign=id_7N8pPLeLjhF&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3tipskif9"
       },
       "image": {
         "ok": true,
@@ -27,7 +27,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/1029519716/46651233823?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM7Aq5olG7FynHHr-93380mltfbTMv36JHax7MEnekmxnTSNavxHHtsGErN8givzZZg2sc6cVQRAfypsxIqmNpcGhlcnRleHTEmAAAAAxGooN4GegbXY6sR529pJwXYSxAyWiPvgiQn7zUoesbR1ZV5SlDmZSeMB259r8o7OIN0BbYRf4hv-_iJZjC-iVMhZBubN3tC6zXbSzx36Et6IGUUxlPwb-VZPa6zCwBemXwTPU_O742TI2X50MjMu2Uvqq8gpba9qbK17YW2FJpmMC4byxLp0OngULMUb5CK9f9aZag&mmp_pid=an_15378290370&uls_trackid=578a15jp00m2&utm_campaign=id_50y5n4QGDqv&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vbkde5rvj"
+        "finalUrl": "https://shopee.co.th/opaanlp/1029519716/46651233823?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAxfBni99JBRaP-ipIbtKciZ0kZ7r_4HWkhXttunnBUkRbIbBx-XHqkN82_FzHcgw1bKjjDZ3aN6HPg-Z2aWs4dT4IJ8Fudn_qIcjnwL4_DvBtu4vkglUfkYvILqAkkaOpxsIXwp36NuXL2NWgag8wVbT3WGDP6v7QPKNGtNt5i5C1gfhALDXlmx7QzRToJkUZKGY7dN&mmp_pid=an_15378290370&uls_trackid=578ijvk100j5&utm_campaign=id_50y5n4QGDqv&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3to7k3n9u"
       },
       "image": {
         "ok": true,
@@ -40,7 +40,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/750836204/27506587805?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElgAAAAxB60_xusLTFlh0aV2Slz80oOkyAFObbIGYeWi_B5FMYDr7F5M9G4-0SKEslzMO7XRMhLJ6CII7ihiJLN1ZzMbajh-ihrnbKNGdAuX1U5eYY315FVqNLu1dOgJOs6li17ZMzfNv9YWqKHIwJZp8NGKUKQn3ScGLLzn8QgOgMU795mkAWXWkWyfHV2Yp5IAcIA4OIQ&mmp_pid=an_15378290370&uls_trackid=578a15od02lm&utm_campaign=id_84BkMDvn4cv&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vbpeatmz7"
+        "finalUrl": "https://shopee.co.th/opaanlp/750836204/27506587805?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElgAAAAwI3APwPghnKv0hQotgEb0EHrfII0uM-t3qwPk6D20eM2hyefovBm69XceNjx7MK-b_vdGw2b3FyftFBgYyXEfG9YVXbRBgndswu6m6czV4_ckm0EA764xZVSQObaC8xGMnE8tsHWbXLPiyWRZzXA5e1dmTJKfaagU1thIWg8HjFPk0lZ1EE4sxehCQafRgltDh3A&mmp_pid=an_15378290370&uls_trackid=578ijvpb01ki&utm_campaign=id_84BkMDvn4cv&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3tsteog3y"
       },
       "image": {
         "ok": true,
@@ -53,7 +53,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/1784451319/47816347992?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAyrnl3QRvU9kQz1J7orG9Cm6SKqYZa20bo_diRZPn7SHghrr11rxi6gH0jvWyyUVBaqa3M7wcU0pXu83ByNrEwlC1vJZXhiifL0RyQ_ezit0vVbDUTL5udJLnur575-l6s9jrMUGlmkl0xgTW5Y40rXRLgWACSe_vp56PEisxwc_Ovqj9e27eIyzbSLwx-umi-yH7c9&mmp_pid=an_15378290370&uls_trackid=578a15qs00l5&utm_campaign=id_A0iQ2RumL1p&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vbrhxfc6b"
+        "finalUrl": "https://shopee.co.th/opaanlp/1784451319/47816347992?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAwpJ4BQWEly_QNsAadMIjAYF2PZrH3KOSF52FXa-phLWg-5aalZ_H2eD88jOsCOHHvp6vzzNdZjSrbTImft5XEeywBm4hQLjVUg30yAPW0Nf-aURXNZMDO0iyYAtvGjm6FBPniPNb2GGZreMkfrVt5o4C-4VzpxyZG8swmhl6F0hcW1C0ATwO5HUvYIGBHE6_ZJ-aGF&mmp_pid=an_15378290370&uls_trackid=578ijvsb01m0&utm_campaign=id_A0iQ2RumL1p&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3tveui76o"
       },
       "image": {
         "ok": true,
@@ -66,7 +66,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/1760248897/51360784660?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAy7wib71rAT1hdnL4eN7wpRQHETNZ_uziNXbW2eRUw5aCkjquoIREgNviH-XOgHATNP8nAATPDg7_4okdGmEyII77bW7Dvis6EA3F0JaU69Ahh33oSqdRtSvhk_gvbZR0llbTrzP4_l9_nAbe2HhN_3ID1YE7v-ISlFOI5ZDKzA1WkW0HbzN8dkRax_YsDpFp4eoeUB&mmp_pid=an_15378290370&uls_trackid=578a15t700lm&utm_campaign=id_AKgO4ilOi7J&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vbtka5asq"
+        "finalUrl": "https://shopee.co.th/opaanlp/1760248897/51360784660?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM7Aq5olG7FynHHr-93380mltfbTMv36JHax7MEnekmxnTSNavxHHtsGErN8givzZZg2sc6cVQRAfypsxIqmNpcGhlcnRleHTEmAAAAAw7vUNNniaa-LTZ3xCxbJK35OMP7FzmRlw2pAUPVk_Y_ndyPl0BFGwHK5O9V43RiOjtWxTl61KM1S3o41glpmg-AWJlAX1CwsNujkEyS7VBP0Y9A7JHATPn8uNrN7M-sfSCEwRt0AweSALIZlmtbTaNxd5af7n1OHzWMDphf0FlEcW6YTSAFpP4BxGO6mEZzwkq3Y4V&mmp_pid=an_15378290370&uls_trackid=578ijvvm00j5&utm_campaign=id_AKgO4ilOi7J&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3tybcds6w"
       },
       "image": {
         "ok": true,
@@ -79,7 +79,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/1823740884/52265923725?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAw9HStcRUsevDL64oj1zhwGnmGy6OFlGoZ4IVUQJIZXnj9kxmn1BddmUeNddKVAjGWW1583BYD2vWEisy3bm8HvEMPA4Qqxv8bholsBmRHW6rYhwaIBKwh8s-NV4yiCpoFvXBJJL0t1ZaLelvAFrWDABPX5PRi2VvuYuybYDeic634M6lqPToEqeN9aRdnLP3ebd_Mh&mmp_pid=an_15378290370&uls_trackid=578a15vh00m2&utm_campaign=id_3XlniCFdaWT&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vbvkba9uy"
+        "finalUrl": "https://shopee.co.th/opaanlp/1823740884/52265923725?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAwoUGPkOPMQbQVeINKUXjrD2Zdeq0GNfbPm06XJSL_vpH3V2811p2HBBn0yshNz2zzTFrrfsddVNczG2FyfujPtE2KqsTw_jTyriA_42ptKnTucAEzpuA63ZEZ31i5KmEcAqzzGOSLRdFdtngt8QZkprU6GsMAsAkDrIEBT3CUKx-n-nRiLuythIFnCW6nh1nZd0VMT&mmp_pid=an_15378290370&uls_trackid=578ik02r01m0&utm_campaign=id_3XlniCFdaWT&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3u238ejv7"
       },
       "image": {
         "ok": true,
@@ -92,7 +92,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/84635067/53153061664?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElAAAAAwDBHYmonO5Tncg1K8A-XJlrGqj0glA2lxWP1kxaO30s1kmCj8v89AYs7WSIkw9A6bhK02LUA6BJSSzQXLYQ-avAEk38NeyYYmUDhwcHzZ3q34iZ1Jx8XOCc3JBanuIrbuIUhJHvNC9C4hVYkKu3q0PyuBI9Pj-yFrxCOADrhsqwdXaMhOSZAmD_T4lPOxENl8&mmp_pid=an_15378290370&uls_trackid=578a161s00j5&utm_campaign=id_2FCEdcIJJWH&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vbxmd2byh"
+        "finalUrl": "https://shopee.co.th/opaanlp/84635067/53153061664?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElAAAAAzVuHGsY87dkgfAvLcYRNH0SBiE8cWDB4SWZuYpIYGwthE5H5UFAAiD6DJpcucxUJAt9wCOqfTED3txx4GVdyEnzX4f9e6x6aDAea3kvZqT6FUVuxoxeRiD3K7OjbfROHUY1VA5bYrI3BJQMi5HC4ZVC741KUxsW-GTDim410H59VYWD3MalyVeEZkijj2QENI&mmp_pid=an_15378290370&uls_trackid=578ik05700tc&utm_campaign=id_2FCEdcIJJWH&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3u44qx6r3"
       },
       "image": {
         "ok": true,
@@ -105,7 +105,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/52941226/48356913056?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElAAAAAxUPricjONQ6U2_h7dZgY7GYGZpwooBDajdh2tHOXkSWRrxBYNX77kITMvF5P1IUAUOuuDfWxydIzR1_4Pk1mGxu3I0hCA2aV6gZd2YJyhY_hITU84-AJXHmwUeNnn6VXzFzRZ6WV3RehG8L2bu832WTcVP6wteGaAVcanCiElc8_6xrPyt6oJ3nKeOpDAs7n0&mmp_pid=an_15378290370&uls_trackid=578a164600kl&utm_campaign=id_9o6PgHnEZ8j&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vbzmuxut3"
+        "finalUrl": "https://shopee.co.th/opaanlp/52941226/48356913056?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElAAAAAz57ypXZ0nrxuNnf449HUQdma9TLRNLzdvvr5DKTiZGcJp_qU6snR5ayH5FbZuz4hqScU6Sbv7D_gLSJXKzaO-SwMJbrr7Yey2liJhkSG62IbJcjd82O4z7wA1kzD2XF6oxKQH949KBobFl5_CemSm59Ku53SShHZm7PqiU5bx9Fv4g5QH7CZLRyjDwL5AfrYE&mmp_pid=an_15378290370&uls_trackid=578ik09m00m0&utm_campaign=id_9o6PgHnEZ8j&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3u7zu82bh"
       },
       "image": {
         "ok": true,
@@ -118,7 +118,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/301015736/50961720943?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElgAAAAzk2il1TUbLrFKGdftMt3BzcK2RPKVVEgH7zeMZ9tlxR-ZJBZG3UcFbADX0Kd8WeW1avPcUiCeLl_jOjoGejaobs1MNfMsT-8XFXI8rWb80R1P3IeUr13rdX8oFjOTGrDFA31hOcHV0JI1IiWEpdoNPlisnvXdkATAu4oNfLaaV8pxUcI8TFAsjJD72zJ5z-qXoaw&mmp_pid=an_15378290370&uls_trackid=578a166m00m2&utm_campaign=id_3HutrUrhRxx&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vc2s2s51h"
+        "finalUrl": "https://shopee.co.th/opaanlp/301015736/50961720943?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElgAAAAyJUBjWrsQDhGCwHa_nFNerUeo_pxfw37wMWvARcT_PkgcJTTOL6duWQB1cqrGr4S21X8N2Q-481q8IV30QcJaIz2kN5Mp1os-PIr3BYVjsExVhXMX-7JydwZJt1SDyddWK5NY4EMxSzuvc-kierM5tbCpIqV2wPcZd3iB4qoYdF09ZgO2CQKUjqtv7jb5F00rOmQ&mmp_pid=an_15378290370&uls_trackid=578ik0c801ki&utm_campaign=id_3HutrUrhRxx&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3ua89m6pw"
       },
       "image": {
         "ok": true,
@@ -131,7 +131,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/5126785/54001041723?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEkgAAAAxAH2JUVC_HUISGTTosCzwrxtaXH-mMNbvjsYu0J_Sdov-3dWpF5SqUj8S4cLP9ETB09uyThVIgtgxxYH82tGNfME-4pE4g41ACdd9geggHp3ZD-Pg2kHUIbS5s3CJVqUFWIzc9oZGzWL8ZVVe4Yejcr_BT1QXRXzXf7YJ61RjrNTCIlVYBPLFUhYSZlV1O&mmp_pid=an_15378290370&uls_trackid=578a169400js&utm_campaign=id_9XE27qxPSCv&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vc4wwaog3"
+        "finalUrl": "https://shopee.co.th/opaanlp/5126785/54001041723?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEkgAAAAxGEM3CEANcJdnXbyMvfICiDxRyJXyZuZj9Z-jNdLyw3oXANpiRBXy8Y1tas8dejSNaaZ0yVFmks6cCR2WYxg95hv4UTGHp5tYLSk-2ZSEX96_NvsHQ23s40v8LMyRAxFmoAdNG-LD1EA3lcmKbKIzdFuzmxbyU2jd8ntZUSaIfOZvx4qDa5UbxL7ginVRM&mmp_pid=an_15378290370&uls_trackid=578ik0f800lm&utm_campaign=id_9XE27qxPSCv&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3ucucee4h"
       },
       "image": {
         "ok": true,
@@ -144,7 +144,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/12480703/41332120635?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElAAAAAw5p40AJxl8Sor8csJJs8uXpMggicMkds3RV31U0nvH-UeasPddnGrWn0v7rKGR1n5JbmlaxsWpYjEnCdMZMM6vC5S_bztFIcW7U7XDJfGunpazNSsMzWjne9v1bDIvTPU9Nr-6N5wJAs0lNcsoAExCTlmWfRql_RlAjxGupQf4AQPNL8YLlRpoJNb8VFSLODE&mmp_pid=an_15378290370&uls_trackid=578a16bh00js&utm_campaign=id_1imL9drQqZF&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vc7137hjd"
+        "finalUrl": "https://shopee.co.th/opaanlp/12480703/41332120635?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElAAAAAzM6X8prn-cPl5n_hEan-uiatOPSiTPZ0zIPy709D6dMIS-FH9vNry8ZZJciGukjldiMDBu9tvT1iVM2H-aQZWDhrddPpE7zo9JLjcdSGyKihx0q2vk4glnA8hqUf6_Md9qDFsFdY_V0G337xaEm531AValFlQqB9sfBuCsmY2OMswczAnvNIZTsxceVm1BiUg&mmp_pid=an_15378290370&uls_trackid=578ik0i600tc&utm_campaign=id_1imL9drQqZF&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3ufekfnbq"
       },
       "image": {
         "ok": true,
@@ -157,7 +157,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/1578549642/29244144386?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAyOpIQonQcJGQnSp1NhDbH9Jc5uGGURjR_a6yAFR16VWkGgFfkka3Oqc18GrnVuXQmmCO40qCTL6WUXf4BZwCm9Q2gyaBXYSqHY4xoRH9GQ88wYAwqGCMY6Clvj11obMy1qpNDYztxQ-s2-zvguT3HtC6XxDuQbjf1ZLvgSDFyXJ26d8TJloCOZ4T0TqSSeUlld0fQu&mmp_pid=an_15378290370&uls_trackid=578a16e100lm&utm_campaign=id_3DX4WUYIrGr&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vc96jg89u"
+        "finalUrl": "https://shopee.co.th/opaanlp/1578549642/29244144386?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMZ4tMa-DJQyOhtHPnQWELAYZQ-pA872Ey8hinHaG1-1bBPsXP64el3_w1fS3G-S7oiFKEnh-nvP0t7ViJqmNpcGhlcnRleHTEmAAAAAw6zU0T2mzmEhU43GR6xfvf4x-LQrNYKQcKFSXloncefPc1rBqC9c-SwLbqbOjAahO39b5gKlPIHTFYxUDetQV7DsxQ9mw_vCCFgRNW_lV7fgn3UuvKACpBEsbLSx7hDygJHhEwRSjPGaY6RdFng2ON2oLOh_lnhW1QjEDgaBFtxHpvDpPZIiIzwm7SKtOmBMHXj1b9&mmp_pid=an_15378290370&uls_trackid=578ik0l501l5&utm_campaign=id_3DX4WUYIrGr&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3uhyj3ggo"
       },
       "image": {
         "ok": true,
@@ -170,7 +170,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/290731308/42731673912?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElgAAAAyrptvrpYSseGh6NBtZlnzrLBiui6b8EWq07W3TVskyQtwQImqvIEEYee5tNWM_E5iIg_rceSDgBYQgVp04vyusR1NFgKXwcCjGK2NrPw_dFriY_9OQpMlwdV8-6VRm3m20xdTeR2Io8lHquUc48UpNDgV3s1GCT5tJSMkDoGiKuLTaLEbD85Ctke5q8E3yQB-S9Q&mmp_pid=an_15378290370&uls_trackid=578a16gd00j5&utm_campaign=id_1TBugz8PEan&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vcb9cwn55"
+        "finalUrl": "https://shopee.co.th/opaanlp/290731308/42731673912?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElgAAAAy8WcIQkXErs9DPj1ZlnTTWc6Ou4sifG2_Wgk2m5NQV1l_xgcEXcdlVn1dg9F4a_BzuQWGNXhk6xpdnql8X-EI1F7aR2YhOLRwYZOl1R22sgQHltZXuT_M4T3uBiEb-quPHjkacBtUbHHiKy-zs-_3B1oM9_Yj-W_qtwW16ImKXXWnrrt9lCeWy8DxjOhJjFsCN3A&mmp_pid=an_15378290370&uls_trackid=578ik0o900j5&utm_campaign=id_1TBugz8PEan&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3ukp89hrw"
       },
       "image": {
         "ok": true,
@@ -183,7 +183,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/237582277/3953008298?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElAAAAAxkoWXQ1zWzFISiukBSmIZN6R3rEazoih4vk_6jwA6jJa1du8A0xe9wehrPxCI4yIQ7U89fOFZc6PSrkkkXlM5Bkuy-75Oolp3CDRNfZK4LpGqfGjtHoCmvm9cMFWfGxWUdDCeryKjIBzT207AqQaufhj-xRdRq3k2kSiCeyqViRQVw38zBGk3jF_om_YjC8Ug&mmp_pid=an_15378290370&uls_trackid=578a16is00kl&utm_campaign=id_2XmIBCf0rxB&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vcddww6ko"
+        "finalUrl": "https://shopee.co.th/opaanlp/237582277/3953008298?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElAAAAAws-XWzq3ge0twp0M0XI2YgnttY11ke7yTcZXNtaYRvfsH0RU44dgsnhQd1JR7Auf9vJRskDgD-2ehRESwb6ukOySZKnqjlv6QS7CgZc1xi312cj8BMaZdMrUi1d8uHgVDUoiHG_v1wvwu1ml8QYqMunoXYdkGDW6J63Rg4Be5OCJhX0q1yInIGQFWZfYhVKDU&mmp_pid=an_15378290370&uls_trackid=578ik0r900m0&utm_campaign=id_2XmIBCf0rxB&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3uoaubkjy"
       },
       "image": {
         "ok": true,
@@ -196,7 +196,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/1271853676/29829993881?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAyf-aDENOC-gCmsazLQMNJSvg8HfBaG5R2zi626zyUFRjut4612ydHZ5UNqi9fiGy8PURMUZgn1SeZmX3CRAUggKgl66C_q-LconHPZrdDkYCjFNaF3266EGaj8oCIz1nWeXbgY_n7PSuL-7NUNv-uJmwpjEJxzdsbWKtG5wXr0X-R4za3Vrc1v-2_2Z8REDaMjKINa&mmp_pid=an_15378290370&uls_trackid=578a16m200kl&utm_campaign=id_7Lc6r9ZYvXd&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vcg6ixuxb"
+        "finalUrl": "https://shopee.co.th/opaanlp/1271853676/29829993881?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAzsBxtWG9cO6FihU0P7sK0jLuwy0KgucWSNHCUkrisfevP7JuLM0kB3IPPmdiapl3-RIRpI3btoe-QowToUWiEGphMNvrMJguMMF3t-m3kBff2zOYt-Ibm40acl5FDa0LW5BnIwyJnSY2kpek2raNSGB5wGH0j614cyrmAW1Du4TQJSAAezvXrxxJGVNyp9iSVhfDKI&mmp_pid=an_15378290370&uls_trackid=578ik0u900m2&utm_campaign=id_7Lc6r9ZYvXd&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3uqwu3im5"
       },
       "image": {
         "ok": true,
@@ -209,7 +209,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/1607201957/50656117318?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAySbDpCGUHSi_BDaUIEY1FAljdtmwBSosuMoBrja7q4kgi70ylgKxf2qDd7_BP9MSHqtXBpF9oBoJ1FocYO3HY5mrvI8MNi2A6OOdVCW2vbz6U-CpaD5QGo2cjlt5CMgYg3lxJlGhFn0YvVgXCIPTqlnKFZ2AhBVsqlez3s_D__qITLrQBFLDVlfW9-3pxK0IH1FzvM&mmp_pid=an_15378290370&uls_trackid=578a16oc00kl&utm_campaign=id_4rGLTNMAKef&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vci6oaf2w"
+        "finalUrl": "https://shopee.co.th/opaanlp/1607201957/50656117318?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAx3L9-Iblm3K6UinLE3PPjU3iqC5-bAIYPshNIoj7f_e09xvBW8wC26hh8hW6EUTElS0ylSjtscuUfN_cIcMLg4-rf_ZRz4mCfd4xlbyrhBKwd_KZJNbttk9L7wbE9Qg03qWmxs7SEwPLD47TnE_u8-oXGbCLpT18jVt7G6QYF2FSj6d9w4mwh7SeaXlHwV1I1tlKNN&mmp_pid=an_15378290370&uls_trackid=578ik11f00m0&utm_campaign=id_4rGLTNMAKef&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3utociqbm"
       },
       "image": {
         "ok": true,
@@ -222,7 +222,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/302196191/5797846374?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElAAAAAxYAU1c3vCKAsR8BFxZzrZ9QRGF5yVh-Qwtv_2zmpUzR-Lx4NNyTZXuBOuL5nX22bbYa_0vQUAI5VCINtWv8xHYB6RK4IfaJXi7SbZQLlbC5jgaIbSAzU8727tzkJyBDjImUS-LlDQFSfSAx6mtUdjgckPxJ5myq-OHrwH68p9v1dKgLImo7MFmiTg70GsINLE&mmp_pid=an_15378290370&uls_trackid=578a16qq01l5&utm_campaign=id_1F9vTtM6N1l&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vcka1ijif"
+        "finalUrl": "https://shopee.co.th/opaanlp/302196191/5797846374?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElAAAAAzLZMcdp5lUYx83U1OSGCZ6i8pqvnWs0ErJFhbdcQ-fQBk8IG8UxwmzuKKn79ZxW48OM3Yl3ST6pd3nu7SNnqQL4M_Jn6gDe0iTq2oBa8zIa-We8iQsJxOAzrOp6uwdpyzjA4S3lhhTGiRq4tx2_1xtGQFOEyBfSBtu2iYtKOuvB45kEZ-vIceqI8zeMhU8xp0&mmp_pid=an_15378290370&uls_trackid=578ik14g00m0&utm_campaign=id_1F9vTtM6N1l&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3uwaw28yu"
       },
       "image": {
         "ok": true,
@@ -235,7 +235,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/1654295371/41574757298?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAwuiL2vbp1XL3sbTFFO8QsNuPwPxjjyVbU8rj-KuP3ZG6MYGsVSpKd5DMk-IVjavKPxOr52hPBD4lZMQxTwfQGUTGp8RIPy3X0F8klM2o_Wi1Rv8iU_K7STDO3sea8aKhsqudSykFX4vkModajOjEl9HsTztL27HpoNtDhBqDV5kLkBHMtNstNtTLaMqaswZMO81ZeE&mmp_pid=an_15378290370&uls_trackid=578a16t700m2&utm_campaign=id_7ckyFG8QRhJ&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vcndjyefh"
+        "finalUrl": "https://shopee.co.th/opaanlp/1654295371/41574757298?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmAAAAAxe3IsleP9TFjkLPFR_CAWfCDsHlQ4yz4HpMjn1-jOFg2Mz_tFX0aNzaIYj8wIqqmQBoWmOpb5a_sWtKRIaViOOySZdP_8k-0QYx9E5aftTj4WXQcyyvt5J-_iWxJNTsKofgx_SLLFQ-7Fl5IXMupEHfBLaawMKCMfhkztMvIl1wQJRGtWO6F9npSP7nF7F22VJZPS2&mmp_pid=an_15378290370&uls_trackid=578ik17g00j5&utm_campaign=id_7ckyFG8QRhJ&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3uyx98cqd"
       },
       "image": {
         "ok": true,
@@ -248,7 +248,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/769105875/26470743072?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElgAAAAzUrYmwJ5nh8YNXPkQmm3ACBEkyH58ysmVOhtrAy5K7TIFlknPEfxEBFb2FyjrS1Fxdwz6C7SiIYR6yVBjVNcvoVUcFpsixH-VfYf3rsoUBGwain9JJEeAW_yprHNLGj-byeQRXwODSwwvDrSBMNISuoRZjGHh-T5H2AVdXNWetnFGytY3TAbFTfcWO86Icy6W-_A&mmp_pid=an_15378290370&uls_trackid=578a16vj00j5&utm_campaign=id_AyoENzfVfpZ&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vcpgd96yd"
+        "finalUrl": "https://shopee.co.th/opaanlp/769105875/26470743072?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElgAAAAytCkrsJWpnsjZKb_Fdxz64_pGS5qyA4I6BuNtjEk0JdZNKsU4q34MfJm5a41GbfgKkkrcEjqCVS2fWLhaeVbc0AgY7u7s7hLCwzKHZLt4uRVskhQURspFwel6ZBdUyNZTgb9cD-2Ldt2rXc5oei33Nvm4HdekGBMwllRO0n5JUQgR7_CiVSbhEcGLunlYph5rdVQ&mmp_pid=an_15378290370&uls_trackid=578ik1ah01kl&utm_campaign=id_AyoENzfVfpZ&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3v2j8uaoy"
       },
       "image": {
         "ok": true,
@@ -261,7 +261,7 @@
       "affiliate": {
         "ok": true,
         "status": 200,
-        "finalUrl": "https://shopee.co.th/opaanlp/769105875/47510117399?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElgAAAAyRAn4HUMDn0xagy-6XriXX8vz-KIcj5nRJ_fFjzbY2XARibyFSvQfPQk6l9BGp3yJhqWtXGFK6Y6cn-Rtoqv-Iox_sQn75PeReDRlts7WJZHu4Y0ewjXFbL1HJI_cyxqR6eq-gUJJYAgCWtnVd_bHh1HJaiVh0urKDqYzdp0p4ZzsDlZ0oBjMf1BLmDIlbny0faw&mmp_pid=an_15378290370&uls_trackid=578a171s00kl&utm_campaign=id_3IBWtMxe8iX&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fx7vcrfrgq5h"
+        "finalUrl": "https://shopee.co.th/opaanlp/769105875/47510117399?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElgAAAAxQ0bATukHliz9ZcjbAuOMs50em0rg-qwNm7n1d_VXScvtcVoDZgHkKN4KmG-uyYW2W8Bt7qLYYUhrIJeoisiQCdQwPqE8nP5PyH5Pb2v3FSYDSLhV43d592d7l8qdAu2se5NInA7kStnEGJEgsADX75qlyPRKk_I0LBS3z_gp21cKH9wjnsmPSmT59UJjJbkdTTQ&mmp_pid=an_15378290370&uls_trackid=578ik1ed00m0&utm_campaign=id_3IBWtMxe8iX&utm_content=----&utm_medium=affiliates&utm_source=an_15378290370&utm_term=fxe3v5wigq3m"
       },
       "image": {
         "ok": true,
